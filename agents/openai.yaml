@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tracking Auditor"
+  short_description: "Audit marketing tracking end to end."
+  default_prompt: "Run a comprehensive tracking audit for this client. Discover the stack first, then validate live connections, browser/site capture, CRM or lead-store routing, automation/webhook handoffs, ad platform offline/server-side conversion uploads, and GA4/GTM events. Report what is proven, configured, unproven, broken, and not applicable."
